@@ -1,26 +1,28 @@
 # meu-guru-irpf
 
+Este é um guia introdutório para IRPF. Seu objetivo é esclarecer dúvidas para iniciantes na hora de declarar seu imposto de renda.
 
-Escolhi fazer um guia introdutório para IRPF. Seu objetivo é esclarecer dúvidas para iniciantes na hora de declarar seu imposto de renda.
+<h1>Curadoria de Fontes:</h1>
+<ul>
+  <li>https://www.gov.br/pt-br/servicos/apurar-imposto-sobre-ganhos-de-capital</li>
+  <li>https://www.gov.br/receitafederal/pt-br/assuntos/meu-imposto-de-renda/preenchimento/declaracao-pre-preenchida</li>
+  <li>https://www.youtube.com/watch?v=llXC2aUl_jU</li>
+  <li>https://www.youtube.com/watch?v=77lb6MONfd0</li>
+  <li>https://www.youtube.com/watch?v=PiQMLgt9IUY</li>
+  <li>https://conteudos.xpi.com.br/aprenda-a-investir/relatorios/o-que-e-irrf/</li>
+  <li>https://www.contabilizei.com.br/contabilidade-online/tudo-sobre-imposto-de-renda-irpf/</li>
+  <li>https://conteudos.xpi.com.br/conteudos-gerais/ir2025-manual-declaracao/</li>
+  <li>https://conteudos.xpi.com.br/aprenda-a-investir/relatorios/irpf-regras-do-imposto-de-renda/</li>
+  <li>https://www.youtube.com/watch?v=C5jX1n3jHL8</li>
+  <li>https://www.gov.br/receitafederal/pt-br/assuntos/meu-imposto-de-renda/quem</li>
+  <li>https://www.gov.br/receitafederal/pt-br/assuntos/meu-imposto-de-renda/tabelas/2026</li>
+  <li>https://content.btgpactual.com/blog/imposto/6-dicas-essenciais-sobre-como-declarar-imposto-de-renda-pela-primeira-vez</li>
+  <li>https://www.youtube.com/watch?v=37jzUGi-0rs</li>
+</ul>
 
-Fontes:
-https://www.gov.br/pt-br/servicos/apurar-imposto-sobre-ganhos-de-capital
-https://www.gov.br/receitafederal/pt-br/assuntos/meu-imposto-de-renda/preenchimento/declaracao-pre-preenchida
-https://www.youtube.com/watch?v=llXC2aUl_jU
-https://www.youtube.com/watch?v=77lb6MONfd0
-https://www.youtube.com/watch?v=PiQMLgt9IUY
-https://conteudos.xpi.com.br/aprenda-a-investir/relatorios/o-que-e-irrf/
-https://www.contabilizei.com.br/contabilidade-online/tudo-sobre-imposto-de-renda-irpf/
-https://conteudos.xpi.com.br/conteudos-gerais/ir2025-manual-declaracao/
-https://conteudos.xpi.com.br/aprenda-a-investir/relatorios/irpf-regras-do-imposto-de-renda/
-https://www.youtube.com/watch?v=C5jX1n3jHL8
-https://www.gov.br/receitafederal/pt-br/assuntos/meu-imposto-de-renda/quem
-https://www.gov.br/receitafederal/pt-br/assuntos/meu-imposto-de-renda/tabelas/2026
-https://content.btgpactual.com/blog/imposto/6-dicas-essenciais-sobre-como-declarar-imposto-de-renda-pela-primeira-vez
-https://www.youtube.com/watch?v=37jzUGi-0rs
+<h1>Prompts</h1>
 
-
-Quais são os documentos que devo ter em mãos antes de começar a fazer minha declaração?
+<h2>Quais são os documentos que devo ter em mãos antes de começar a fazer minha declaração?</h2>
 
 Para iniciar sua declaração de IRPF 2026 (ano-base 2025), é fundamental organizar a documentação com antecedência para garantir que as informações sejam precisas e evitar a malha fina.
 Aqui estão os principais documentos que você deve ter em mãos:
@@ -58,9 +60,7 @@ Para reduzir o imposto devido no modelo de deduções legais, você precisará d
 Dica: Se você possui conta gov.br nível prata ou ouro, a declaração pré-preenchida facilita o processo ao importar automaticamente diversos desses dados das fontes pagadoras, bancos e serviços médicos. No entanto, é sua responsabilidade conferir cada informação com os documentos físicos para validar os valores.
 
 
-—————————————
-
-Quais os erros mais comuns que um iniciante (pessoa que está comecando a aprender a declarar seu IRPF) pode cometer?
+<h2>Quais os erros mais comuns que um iniciante (pessoa que está comecando a aprender a declarar seu IRPF) pode cometer?</h2>
 
 Para quem está começando a aprender a declarar o IRPF, os erros mais comuns geralmente envolvem confusão de conceitos técnicos, omissões de dados e falta de conferência em ferramentas automatizadas. Abaixo estão os principais pontos de atenção destacados nas fontes:
 1. Confundir Valor de Mercado com Custo de Aquisição
@@ -93,10 +93,7 @@ Iniciantes costumam registrar a mesma pessoa como dependente e alimentando (quem
 9. Perder o Prazo de Entrega
 Por fim, deixar para a última hora e perder o prazo final (que em 2026 encerra-se em 29 de maio) acarreta multa mínima de R$ 165,74, que pode chegar a 20% do imposto devido.
 
-
-—————————————————
-
-Quais as condições em que terei restituição?
+<h2>Quais as condições em que terei restituição?</h2>
 
 A restituição do Imposto de Renda ocorre quando o valor do imposto retido na fonte (IRRF) ou pago ao longo do ano-calendário é superior ao valor efetivamente devido, calculado no momento da Declaração de Ajuste Anual.
 Abaixo estão as principais condições e fatores que determinam se você terá direito a receber dinheiro de volta do Leão em 2026:
@@ -135,10 +132,10 @@ Calendário de Restituição 2026:
 * 3º Lote: 31 de julho.
 * 4º Lote: 28 de agosto.
 
-—————————————
-Miniguia
 
-Faça um resumo sobre o tópico que possa ser usado como checklist na hora da declaração.
+<h1>Miniguia</h1>
+
+<h2>Faça um resumo sobre o tópico que possa ser usado como checklist na hora da declaração.</h2>
 
 Este é um resumo estruturado como checklist para orientar sua declaração de IRPF 2026 (ano-base 2025), consolidando as regras, documentos e prazos identificados nas fontes:
 
@@ -180,49 +177,56 @@ Organize os seguintes documentos antes de abrir o programa:
 
 Importante: Se você não é obrigado a declarar, mas teve imposto retido na fonte em 2025, deve enviar a declaração voluntariamente para recuperar esse valor via restituição.
 
-—————————————————
 
+<h2>Glossário com os principais conceitos aprendidos</h2>
 
-Glossário com os principais conceitos aprendidos
 Aqui está um glossário com os principais conceitos do Imposto de Renda Pessoa Física (IRPF 2026), com base nas fontes oficiais e orientações técnicas:
-A
+
+<h3>A</h3>
 * Alimentando: Pessoa que recebe pensão alimentícia em decorrência de decisão judicial, acordo homologado judicialmente ou escritura pública. Diferencia-se do dependente pois as regras de dedução e inclusão de rendimentos são distintas.
 * Ano-Calendário: É o ano em que os rendimentos foram efetivamente recebidos e os fatos geradores do imposto ocorreram (para a declaração de 2026, o ano-calendário é 2025).
 * Apurar Imposto: Procedimento de calcular e pagar o imposto devido ao longo do ano, geralmente sobre ganhos de capital ou renda variável, antes do prazo da declaração anual.
-B
+<h3>B</h3>
 * Bens e Direitos: Ficha onde devem ser declarados todos os ativos do contribuinte em 31/12/2025, como imóveis, veículos, ações, saldos bancários e criptoativos.
 * Bets (Apostas): Nova categoria de rendimentos para ganhos com apostas de quota fixa. Ganhos líquidos acima de R$ 28.467,20 por ano sofrem tributação exclusiva de 15%.
-C
+<h3>C</h3>
 * Carnê-leão: Recolhimento mensal obrigatório do imposto para pessoas físicas que recebem rendimentos de outras pessoas físicas ou do exterior (ex: aluguéis, pensões ou trabalho autônomo).
 * ComprovaBet: Sistema criado pela Receita Federal para rastrear ganhos e perdas em plataformas de apostas.
 * Custo de Aquisição: O valor efetivamente pago por um bem ou direito no momento da compra. É este valor (e não o de mercado) que deve ser mantido na declaração, salvo benfeitorias comprovadas.
-D
+<h3>D</h3>
 * DARF (Documento de Arrecadação de Receitas Federais): Guia utilizada para o pagamento de tributos federais, como o imposto sobre ganho de capital ou o imposto mensal de renda variável.
 * Declaração de Ajuste Anual (DIRPF): Prestação de contas feita anualmente à Receita Federal para consolidar rendimentos, despesas e impostos pagos no ano anterior.
 * Declaração Pré-Preenchida: Modalidade que importa automaticamente dados de fontes pagadoras, imobiliárias e serviços médicos, disponível para quem tem conta gov.br nível prata ou ouro.
 * Deduções Legais: Despesas que podem ser subtraídas da base de cálculo do imposto para reduzir o valor a pagar ou aumentar a restituição (ex: saúde, educação e dependentes).
 * Dependente: Pessoa que possui relação de dependência prevista em lei com o contribuinte (ex: cônjuge, filhos até 21 anos ou 24 se universitários). Seus rendimentos também devem ser informados.
 * Desconto Simplificado: Opção de tributação que substitui as deduções legais por um abatimento padrão de 20% sobre os rendimentos tributáveis (limitado a R$ 16.754,34 no IRPF 2026).
-E
+<h3>E</h3>
 * Exercício: É o ano em que a declaração é entregue (no caso, 2026).
-G
+<h3>G</h3>
 * Ganho de Capital: Diferença positiva entre o valor de venda (alienação) de um bem ou direito e o seu custo de aquisição.
-I
+<h3>I</h3>
 * Imposto Dedo-Duro: Retenção simbólica feita pelas corretoras (0,005% em operações comuns ou 1% em day trade) que serve como antecipação e aviso à Receita Federal de que houve uma operação em bolsa.
 * Informe de Rendimentos: Documento oficial fornecido por empresas, bancos e corretoras com o resumo de todos os valores recebidos e impostos retidos no ano.
 * IRRF (Imposto de Renda Retido na Fonte): Imposto descontado diretamente do rendimento (como salário ou investimentos) pela fonte pagadora antes de chegar ao contribuinte.
-M
+<h3>M</h3>
 * Malha Fina (Malha Fiscal): Processo de verificação da Receita Federal que retém declarações com inconsistências, erros de preenchimento ou omissão de dados para conferência detalhada.
-P
+<h3>P</h3>
 * Preço Médio: Média ponderada dos custos de compra de um mesmo ativo (como ações). É essencial para apurar o lucro ou prejuízo no momento da venda.
-R
+<h3>R</h3>
 * Rendimentos Isentos e Não Tributáveis: Valores recebidos que não sofrem cobrança de IR, mas devem ser declarados (ex: dividendos, heranças, rendimento de poupança/LCI/LCA).
 * Rendimentos Sujeitos à Tributação Exclusiva: Rendimentos cujo imposto é retido na fonte e não pode ser compensado na declaração anual (ex: CDB, Tesouro Direto e Juros sobre Capital Próprio).
 * Rendimentos Tributáveis: Valores sobre os quais incide o cálculo do imposto de renda, como salários, aposentadorias e aluguéis.
 * Restituição: Devolução de parte do imposto pago a maior ao longo do ano, calculada após as deduções na declaração.
 
+<h2>Prompts reutilizáveis</h2>
 
-Como funciona a nova isenção para quem ganha até R$5.000?
-Quais as vantagens de usar a declaração pré-preenchida em 2026?
-Como funciona o modelo de deduções legais?
-Quais as regras para declarar investimentos no exterior?
+<ul>
+  <li>Como funciona a nova isenção para quem ganha até R$5.000?</li>
+  <li>Quais as vantagens de usar a declaração pré-preenchida em 2026?</li>
+  <li>Como funciona o modelo de deduções legais?</li>
+  <li>Quais as regras para declarar investimentos no exterior?</li>
+</ul>
+
+
+
+
